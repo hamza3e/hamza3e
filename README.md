@@ -2,7 +2,12 @@ I am a machine learning engineer with a PhD in electronics engineering from Yıl
 most of my work has been medical AI built with pathologists and clinicians, and I usually build the software around
 the model as well. Most of it lives in private repositories of the teams I work with, so here is a short summary.
 
-### Public project
+### Public projects
+
+**CT scanner shift in lung-nodule models** ([luna25-scanner-shift](https://github.com/hamza3e/luna25-scanner-shift),
+Dec 2026). A pre-registered check, on the public LUNA25 training data, of whether a lung-nodule malignancy model holds
+on a CT manufacturer left out of training. A trained CNN lost 0.035 AUC on GE scans, while frozen FMCIB and DINOv3
+features held.
 
 **Ovarian cancer report agent** ([ovarian-agent-contract](https://github.com/hamza3e/ovarian-agent-contract), Nov 2026,
 in progress). A pathology-report agent on public TCGA-OV reports. A local open-weight model extracts the findings, code
