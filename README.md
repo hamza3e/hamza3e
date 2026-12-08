@@ -2,19 +2,6 @@ I am a machine learning engineer with a PhD in electronics engineering from Yıl
 most of my work has been medical AI built with pathologists and clinicians, and I usually build the software around
 the model as well. Most of it lives in private repositories of the teams I work with, so here is a short summary.
 
-### Public projects
-
-**CT scanner shift in lung-nodule models** ([luna25-scanner-shift](https://github.com/hamza3e/luna25-scanner-shift),
-Dec 2026). A pre-registered check, on the public LUNA25 training data, of whether a lung-nodule malignancy model holds
-on a CT manufacturer left out of training. A trained CNN lost 0.035 AUC on GE scans, while frozen FMCIB and DINOv3
-features held.
-
-**Ovarian cancer report agent** ([ovarian-agent-contract](https://github.com/hamza3e/ovarian-agent-contract), Nov 2026,
-in progress). A pathology-report agent on public TCGA-OV reports. A local open-weight model extracts the findings, code
-checks each evidence quote against the report, and a LangGraph step sends a case for review when the report and the
-registry disagree. The [study guide](https://hamza3e.github.io/ovarian-agent-contract/study-guide.html) is the clinical
-and ML background I worked through, step by step, while building it.
-
 ### Medical AI (private repositories)
 
 **Bladder cancer** (MedTech Pioneers in Innovation, 2026). The goal is grading support from hospital data with
@@ -39,6 +26,19 @@ pipeline, with collaborators at Stanford and MD Anderson.
 representation of the skeleton joints and classified with ShuffleNet V2 plus a deformable layer, tested on four public
 datasets ([*Image Analysis and Stereology* 2024](https://doi.org/10.5566/ias.3087)). M.Sc. on RF heating in 3 T MRI,
 with in-vivo sheep experiments and organ-by-organ MR segmentation for simulation (*eMagRes* 2020).
+
+### Public projects
+
+**CT scanner shift in lung-nodule models** ([luna25-scanner-shift](https://github.com/hamza3e/luna25-scanner-shift),
+Dec 2026). A pre-registered check, on the public LUNA25 training data, of whether a lung-nodule malignancy model holds
+on a CT manufacturer left out of training. A trained CNN lost 0.035 AUC on GE scans, while frozen FMCIB and DINOv3
+features held.
+
+**Ovarian cancer report agent** ([ovarian-agent-contract](https://github.com/hamza3e/ovarian-agent-contract), Nov 2026,
+in progress). A pathology-report agent on public TCGA-OV reports. A local open-weight model extracts the findings, code
+checks each evidence quote against the report, and a LangGraph step sends a case for review when the report and the
+registry disagree. The [study guide](https://hamza3e.github.io/ovarian-agent-contract/study-guide.html) is the clinical
+and ML background I worked through, step by step, while building it.
 
 ### Software and hardware
 
